@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DeutschVerbTrainer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+    <h1>DeutschVerbTrainer</h1>
+    <p class="version">Version 0.2</p>
+
+    <div class="search-box">
+        <label>Suche nach deutschem oder russischem Wort (Поиск по немецкому или русскому слову)</label>
+        <input type="text" placeholder="sehen / видеть">
+    </div>
+
+    <div class="card">
+        <div class="top-line">
+            <h2>sehen <span>(видеть)</span></h2>
+            <button>🔊 Zuhören</button>
+        </div>
+
+        <p><b>Verbtyp:</b> Untrennbares Verb (неотделяемый глагол)</p>
+
+        <div class="memory-line">
+            sehen — sieht — hat gesehen — sah
+        </div>
+
+        <p class="rule">
+            Regel: Неправильный глагол. Глагол в простом предложении стоит на 2-й позиции.
+        </p>
+
+        <h3>Präsens</h3>
+
+        <table>
+            <tr>
+                <th>Person</th>
+                <th>Verb</th>
+                <th>Beispiel</th>
+                <th>Übersetzung</th>
+            </tr>
+            <tr>
+                <td>ich</td>
+                <td><b>sehe</b></td>
+                <td>Ich sehe ein Auto.</td>
+                <td>Я вижу машину.</td>
+            </tr>
+            <tr>
+                <td>du</td>
+                <td><b>siehst</b></td>
+                <td>Du siehst ein Auto.</td>
+                <td>Ты видишь машину.</td>
+            </tr>
+            <tr>
+                <td>er/sie/es/man</td>
+                <td><b>sieht</b></td>
+                <td>Er sieht ein Auto.</td>
+                <td>Он видит машину.</td>
+            </tr>
+        </table>
+
+        <h3>Satzstruktur — Gesetz</h3>
+
+        <div class="structure">
+            <span>Ich</span>
+            <span>sehe</span>
+            <span>ein Auto.</span>
+        </div>
+
+        <div class="structure-labels">
+            <span>Subjekt</span>
+            <span>Verb</span>
+            <span>Objekt</span>
+        </div>
+    </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
